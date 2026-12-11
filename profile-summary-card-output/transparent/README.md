@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/Stilsi-dev/Stilsi-dev/main/profile-summary-card-output/transparent/4-productive-time.svg)
-```
-
-    
